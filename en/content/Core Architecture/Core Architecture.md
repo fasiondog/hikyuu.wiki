@@ -30,6 +30,13 @@
 8. [Cross-Cutting Concerns](#cross-cutting-concerns)
 9. [System Context Diagram](#system-context-diagram)
 
+## C++ Core Components
+- [C++ Core](C++ Core/C++ Core.md)
+- [Core Utilities](C++ Core/Core Utilities.md)
+- [Data Management](C++ Core/Data Management.md)
+- [Indicator System](C++ Core/Indicator System.md)
+- [Trading Components](C++ Core/Trading Components.md)
+
 ## Introduction
 The Hikyuu framework is a high-performance quantitative trading system that combines the computational efficiency of C++ with the usability and ecosystem integration of Python. This architectural documentation provides a comprehensive overview of the framework's design, focusing on its hybrid implementation, architectural patterns, component interactions, and technical decisions. The framework is designed to handle financial data processing, technical analysis, and trading system execution with optimal performance while maintaining developer accessibility through Python interfaces.
 

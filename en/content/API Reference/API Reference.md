@@ -29,6 +29,32 @@
 7. [C++ Core API](#c-core-api)
 8. [Python Interface](#python-interface)
 
+## API Reference by Category
+- [Data Management](Data Management/Data Management.md)
+  - [Base Info Drivers](Data Management/Base Info Drivers.md)
+  - [Block Info Drivers](Data Management/Block Info Drivers.md)
+  - [Data Driver Factory](Data Management/Data Driver Factory.md)
+  - [KData Drivers](Data Management/KData Drivers.md)
+- [Indicator System](Indicator System/Indicator System.md)
+  - [Built-in Indicators](Indicator System/Built-in Indicators.md)
+  - [Custom Indicator Development](Indicator System/Custom Indicator Development.md)
+  - [TA-Lib Integration Indicators](Indicator System/TA-Lib Integration Indicators.md)
+- [Trading System Components](Trading System Components/Trading System Components.md)
+  - [Allocation Funds](Trading System Components/Allocation Funds.md)
+  - [Money Management](Trading System Components/Money Management.md)
+  - [Profit Goals](Trading System Components/Profit Goals.md)
+  - [Signal Indicators](Trading System Components/Signal Indicators.md)
+  - [Slippage Models](Trading System Components/Slippage Models.md)
+  - [Stop Loss Algorithms](Trading System Components/Stop Loss Algorithms.md)
+  - [Trading Conditions](Trading System Components/Trading Conditions.md)
+- [Utilities and Helpers](Utilities and Helpers/Utilities and Helpers.md)
+  - [Core Utilities](Utilities and Helpers/Core Utilities.md)
+  - [Database Connectivity](Utilities and Helpers/Database Connectivity.md)
+  - [Datetime Utilities](Utilities and Helpers/Datetime Utilities.md)
+  - [INI Parser](Utilities and Helpers/INI Parser.md)
+  - [Plugin System](Utilities and Helpers/Plugin System.md)
+  - [Threading and Concurrency](Utilities and Helpers/Threading and Concurrency.md)
+
 ## Introduction
 The Hikyuu framework is a comprehensive quantitative trading system that provides tools for financial data management, technical indicator calculation, trading strategy development, and backtesting. This API reference documents the public interfaces exposed by both the C++ core and Python interface, organized by functional areas. The framework follows an object-oriented design with clear separation of concerns between data management, analysis components, and trading systems.
 

@@ -24,6 +24,22 @@
 3. [Indicator API](#indicator-api)
 4. [TradeManager API](#trademanager-api)
 
+## API详细参考
+- [数据管理API](数据管理API.md)
+- [技术指标API](技术指标API.md)
+- [交易管理API](交易管理API.md)
+- [工具与辅助API](工具与辅助API.md)
+- [交易系统组件API](交易系统组件API/交易系统组件API.md)
+  - [交易系统核心API](交易系统组件API/交易系统核心API.md)
+  - [信号指示器组件API](交易系统组件API/信号指示器组件API.md)
+  - [条件判断组件API](交易系统组件API/条件判断组件API.md)
+  - [止损组件API](交易系统组件API/止损组件API.md)
+  - [盈利目标组件API](交易系统组件API/盈利目标组件API.md)
+  - [移滑价差组件API](交易系统组件API/移滑价差组件API.md)
+  - [资金分配组件API](交易系统组件API/资金分配组件API.md)
+  - [资金管理组件API](交易系统组件API/资金管理组件API.md)
+  - [选股器组件API](交易系统组件API/选股器组件API.md)
+
 ## StockManager API
 
 StockManager是Hikyuu框架的核心组件，负责管理所有证券信息。通过全局变量`sm`可直接访问其实例。
