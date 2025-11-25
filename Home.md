@@ -4,5 +4,5 @@
 
 Please select your preferred language:
 
-- [English](en/content/en_index)
-- [中文](zh/content/zh_index)
+- [English](en_index)
+- [中文](zh_index)
